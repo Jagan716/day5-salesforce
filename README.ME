@@ -1,0 +1,302 @@
+# Day 5 - Apex Introduction
+
+---
+
+# What is Apex?
+
+Apex is Salesforce’s programming language used to build custom business logic and automation inside Salesforce applications.
+
+It is similar to Java and allows developers to create advanced features that cannot be handled using only clicks and configuration tools.
+
+Apex is mainly used for:
+- Complex business logic
+- Custom automation
+- Database operations
+- External integrations
+- Advanced validations
+
+---
+
+# Why Apex is Needed
+
+Salesforce provides declarative tools like:
+- Flows
+- Validation Rules
+- Process Builder
+- Formula Fields
+
+These tools are useful for simple automation and configuration.
+
+However, enterprise applications often require:
+- Complex calculations
+- API integrations
+- Advanced eligibility rules
+- Bulk data processing
+- Custom workflows
+
+Such requirements need programming flexibility, which is provided by Apex.
+
+---
+
+# Flow vs Apex
+
+| Flow | Apex |
+|------|------|
+| No-code automation | Coding-based automation |
+| Easy to create | Requires programming knowledge |
+| Suitable for simple logic | Suitable for complex logic |
+| Faster development | More flexibility and control |
+| Limited customization | Highly customizable |
+| Best for standard automation | Best for enterprise-level logic |
+
+---
+
+# Configuration vs Coding
+
+## Configuration
+Configuration means building Salesforce applications using clicks instead of code.
+
+Examples:
+- Validation Rules
+- Flows
+- Formula Fields
+- Page Layouts
+
+Advantages:
+- Faster development
+- Easier maintenance
+- No programming required
+
+---
+
+## Coding
+Coding means writing programs using Apex to implement advanced business requirements.
+
+Advantages:
+- Full customization
+- Complex logic handling
+- External integrations
+- Better control over processes
+
+---
+
+# Real Examples Where Apex is Needed
+
+## 1. Complex Fee Calculation
+
+A college may calculate student fees based on:
+- Scholarships
+- Discounts
+- Late payment penalties
+- Installment plans
+
+This logic becomes too complex for Flows, so Apex is required.
+
+---
+
+## 2. External Payment Gateway Integration
+
+When Salesforce needs to connect with:
+- Razorpay
+- PayPal
+- Stripe
+
+Apex is needed to:
+- Send API requests
+- Receive responses
+- Handle payment errors
+- Update payment status
+
+---
+
+## 3. Advanced Eligibility Logic
+
+Student admission eligibility may depend on:
+- Marks
+- Attendance
+- Category reservation
+- Course availability
+- Fee payment status
+
+Handling multiple conditions is easier using Apex.
+
+---
+
+# Integrated College Management System
+
+## CRM
+
+Salesforce CRM is used to manage:
+- Student admissions
+- Courses
+- Faculty information
+- Academic records
+
+---
+
+## Objects
+
+Custom objects used:
+- Student
+- Course
+- Faculty
+
+---
+
+## Relationships
+
+Relationships connect objects together.
+
+Example:
+- One Course can have many Students
+- One Faculty can teach many Courses
+
+---
+
+## Validation Rule
+
+Validation ensures correct data entry.
+
+Example:
+- Student email is mandatory during registration.
+
+---
+
+## Formula Field
+
+Formula fields automatically calculate values.
+
+Example:
+- Remaining Seats = Total Seats - Registered Students
+
+---
+
+## Flow
+
+Flows automate simple processes.
+
+Example:
+- Send automatic welcome email after student registration.
+
+---
+
+## Apex
+
+Apex handles advanced business logic.
+
+Example:
+- Check student eligibility using marks, attendance, and seat availability before confirming admission.
+
+---
+
+# Pseudocode Examples
+
+## Example 1
+
+IF seats are full  
+THEN block registration
+
+---
+
+## Example 2
+
+IF attendance < 75%  
+THEN notify student
+
+---
+
+## Example 3
+
+IF fee not paid  
+THEN disable exam hall ticket
+
+---
+
+## Example 4
+
+IF student marks >= required marks  
+AND seats available  
+THEN allow admission
+
+---
+
+# Reflection
+
+Enterprise systems cannot rely only on clicks and configuration because businesses often require:
+- Advanced automation
+- Complex calculations
+- External integrations
+- Large-scale data handling
+- Custom business rules
+
+Declarative tools are useful for simple automation, but they have limitations.
+
+Programming using Apex provides:
+- Flexibility
+- Scalability
+- Better control
+- Advanced customization
+
+Therefore, enterprise applications eventually require programming.
+
+---
+
+# Reflective Questions
+
+## 1. Why is Apex needed if Salesforce already has Flows?
+
+Flows are good for simple automation, but Apex is needed for advanced business logic and integrations.
+
+---
+
+## 2. When should developers prefer no-code solutions?
+
+Developers should prefer no-code solutions when requirements are simple because they are easier and faster to maintain.
+
+---
+
+## 3. What problems require custom programming?
+
+Problems involving:
+- Complex calculations
+- API integrations
+- Bulk processing
+- Advanced validations
+
+require custom programming.
+
+---
+
+## 4. Why is business logic important in enterprise systems?
+
+Business logic ensures company rules and processes are implemented correctly and consistently.
+
+---
+
+## 5. Why should developers avoid unnecessary coding?
+
+Unnecessary coding increases:
+- Complexity
+- Maintenance effort
+- Chances of bugs
+
+Using declarative tools when possible keeps systems simpler.
+
+---
+
+## 6. How does programming increase flexibility?
+
+Programming allows developers to create custom features and implement logic beyond standard platform capabilities.
+
+---
+
+# Conclusion
+
+Today’s learning helped in understanding:
+- What Apex is
+- Why Apex exists
+- Difference between Flow and Apex
+- Difference between declarative and programmatic development
+- How Salesforce handles real business logic
+
+Apex plays an important role in building scalable enterprise-level Salesforce applications.
